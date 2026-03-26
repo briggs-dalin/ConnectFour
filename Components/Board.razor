@@ -112,7 +112,7 @@
             pieces[turn] = $"player{player} col{col} drop{landingRow}";
 
             // ✅ Add move to history
-            moveHistory.Add($"Move {turn + 1}: Player {player} → Column {col}");
+            moveHistory.Add($"Move {turn + 1}: Player {player} → Column {col + 1}");
         }
         catch (ArgumentException ex)
         {
